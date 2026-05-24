@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|c:\\users\\stixo\\documents\\it corp pt\\vrproject\\assets\\movingtarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|solutionrelative:assets\\movingtarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|c:\\users\\stixo\\documents\\it corp pt\\vrproject\\assets\\arrowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|solutionrelative:assets\\arrowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\assets\\arrowhit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED4E5404-283F-BF83-1E68-BF8BEFFEADDD}|Assembly-CSharp.csproj|solutionrelative:assets\\arrowhit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovingTarget.cs",
+              "DocumentMoniker": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\MovingTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\MovingTarget.cs",
+              "ToolTip": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\MovingTarget.cs",
+              "RelativeToolTip": "Assets\\MovingTarget.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:33:13.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArrowHit.cs",
+              "DocumentMoniker": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\ArrowHit.cs",
+              "RelativeDocumentMoniker": "Assets\\ArrowHit.cs",
+              "ToolTip": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\ArrowHit.cs",
+              "RelativeToolTip": "Assets\\ArrowHit.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:08:30.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArrowManager.cs",
+              "DocumentMoniker": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\ArrowManager.cs",
+              "RelativeDocumentMoniker": "Assets\\ArrowManager.cs",
+              "ToolTip": "C:\\Users\\stixo\\Documents\\IT Corp PT\\VRProject\\Assets\\ArrowManager.cs",
+              "RelativeToolTip": "Assets\\ArrowManager.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAwMMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:52:36.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

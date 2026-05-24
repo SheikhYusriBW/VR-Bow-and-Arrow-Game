@@ -1,0 +1,5 @@
+C:/Users/stixo/Documents/IT Corp PT/VRProject/.utmp/RelWithDebInfo/4u3z1zez/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/stixo/Documents/IT Corp PT/VRProject/.utmp/RelWithDebInfo/4u3z1zez/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/stixo/Documents/IT Corp PT/VRProject/.utmp/RelWithDebInfo/4u3z1zez/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/stixo/Documents/IT Corp PT/VRProject/.utmp/RelWithDebInfo/4u3z1zez/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/stixo/Documents/IT Corp PT/VRProject/.utmp/RelWithDebInfo/4u3z1zez/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
